@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="solar.gif" width="100%" alt="a cinematic ASCII tour: sun to Neptune">
-</p>
-
 # Saksham Srivastava
 
 I build at the layers most people never see: FPGA tooling, bare-metal
@@ -10,7 +6,7 @@ graduating May 2027.
 
 [Portfolio](https://portfolio-eight-beta-78.vercel.app) · [Email](mailto:saksham146053@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sakshamsriv)
 
-## Proof, not promises
+## Currently working on:
 
 - **[Helion](https://github.com/helion-fpga/helion)** is an FPGA CAD suite I
   wrote in Rust: synthesis, packing, placement, PathFinder routing, timing

@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sakshamsriv"><img src="https://img.shields.io/badge/LinkedIn-sakshamsriv-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:saksham146053@gmail.com"><img src="https://img.shields.io/badge/Email-saksham146053%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:sakshamsrivaastava@gmail.com"><img src="https://img.shields.io/badge/Email-sakshamsrivaastava%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://sakshamsri.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sakshamsri.vercel.app-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
 

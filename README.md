@@ -21,10 +21,6 @@ I like the layers most people never see. I wrote an FPGA toolchain whose bitstre
 - **USF SHIELD Lab**: Zephyr firmware on an nRF52840 that streams 10 sensors at 40 BLE frames/s with **0% frame loss** for a head-impact-detecting mouthguard.
 - **USF AICC Lab**: features for a production AI tutor used by **20,000+ students**, including a 40% cut in Gemini latency.
 
-## Recently
-
-- **AeroLot.ai, Software Engineering Intern** (Aug – Dec 2026): shipped 12 LLM agents and 33 Autopilot rules for car dealerships, with RAG on Qdrant, LangGraph state that carries across web, SMS, and voice, and a propose/approve/undo loop across 5 risk tiers so no agent write lands unreviewed.
-
 ## Featured projects
 
 | Project | What it does | Built with |
@@ -39,12 +35,6 @@ I like the layers most people never see. I wrote an FPGA toolchain whose bitstre
 | [**visualizzer**](https://github.com/saksham-45/visualizzer) · [live demo](https://visualizzer.vercel.app/) | Audio-reactive visuals from a 2048-point FFT at 60 fps | JavaScript, WebGL2 |
 
 More: [ZedBoard VHDL datapaths](https://github.com/saksham-45/zedboard-vhdl-datapaths) · [Perfectable](https://github.com/saksham-45/perfectable) · [isomercount](https://github.com/saksham-45/isomercount) · [introvertensemble](https://github.com/saksham-45/introvertensemble)
-
-## Open source and leadership
-
-- **50+ merged PRs** across 20+ repos, including docker-android (15k+ stars) and LMMS (10.7k stars), where I added a 147-tool MCP server for voice control.
-- **Awards:** 1st Place, HealthHacks · 2nd Place, ShellHacks 2026 · 2x HacktheBay CTF runner-up
-- **Leadership:** Tech Lead, White Hatters · founder of Covid-Help (40,000+ users, 15+ volunteer engineers) · Greenpeace India project intern (50,000+ petition signatures)
 
 ## Stack
 
